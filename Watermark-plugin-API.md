@@ -48,6 +48,16 @@ _valueVert:_
 
     $("#block").watermark("position_at", "right", "bottom");
 
+* coordinate_x: function(x)    
+* coordinate_y: function(y)    
+
+Помещает блок в указанных абсолютных координатах относительно родительского блока. 
+
+Следующий код установит блоку left=50 и top=70:
+
+    $("#block").watermark("coordinate_x", 50)  
+               .watermark("coordinate_y", 70);  
+
 #####Прочие методы
 * image: function(imgPath) - устанавливает изображение водяного знака  
 * opacity: function(value) - устанавливает прозрачность  
